@@ -18,3 +18,6 @@ Bi radi bili obveščeni o novostih, popustih in posebnih akcijah, kot so brezpl
 
 ### Ukinitev računa
 Če izberete možnost Ukinitev uporabniški račun, boste prejeli elektronsko sporočilo z navodili za ukinitev računa. POZOR: Ukinitev računa je nepovratna in onemogoča nadaljnji dostop do podatkov o naročilih.
+
+## Moji naslovi
+Če naročate artikel na drug naslov (ne na glavnega), lahko tukaj dodate novega. To velja tako za naslove za pošiljanje računa kot naslove za dostavo. Vpišete lahko več naslovov in potem vsakič preprosto izberete pravega.
