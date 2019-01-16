@@ -1,24 +1,20 @@
 ## KDO SMO?
 Smo specializirana spletna računalniška trgovina. Nudimo super ponudbo komponent, prenosnikov, kablov, konzol, iger, monitorjev, routerjev, PCjev, top grafične kartice. 
 
-## Zakaj izbrati nas?
-Nakupovanje v naši spletni trgovini je varno, udobno in ugodno. Spletni trgovini zaupa že preko 500.000 različnih uporabnikov, kar potrjuje dejstvo, da smo zanesljiv in zaupanja vreden spletni trgovec. Smo pionir spletnega nakupovanja v Sloveniji, saj naše delovanje sega v leto 2002, ko smo iz male lokalne spletne trgovine iz leta v leto rasli, se razvijali, učili na lastnih napakah ter vedno stremeli k najboljši storitvi za naše kupce.
+## Kako opraviti nakup
+V naši spletni trgovini vam Moj račun omogoča hiter in preprost dostop do podatkov o vaših naročilih. Kot registriran uporabnik imate dostop do številnih podatkov. Tako lahko preverite stanje svojega naročila ali (če je še možno) spremenite osebne podatke ter naslov za prejemanje računov in dostavo. Ustvarite lahko svoj profil in prejemate naše e-novice z akcijskimi ponudbami, trenutnimi popusti in novostmi.
 
-Pri našem delu nas vodijo sledeče vrednote:
+Na uvodni strani Moj račun boste našli praktičen pregled. Tu lahko spreminjate gesla, urejate osebne podatke in naslove dostave ter računa, se prijavite na e-novice itd.
 
-- prijaznost in pomoč pri nakupu,
-- kakovost storitve,
-- zanesljivost in varnost,
-- hitrost storitve,
-- ugodne cene,
-- pozornost na malenkosti.
-Vse vrednote bomo vedno uresničevali in veseli bomo tudi vaše pomoči pri tem. V kolikor imate kakršenkoli predlog za izboljšave, pohvalo ali kritiko, nam le-to sporočite, saj nam to omogoča, da lahko naše storitve še izboljšamo za vas.
+## ### 1. Moja naročila
+### Pregled naročil
+Vsa naročila so sistematično urejena po datumu. Vsako naročilo je opremljeno z lastno zaporedno številko, ki jo lahko uporabljate za lažjo komunikacijo z referenti Centra za pomoč uporabnikom in identifikacijo artikla pri osebnem prevzemu. Iz seznama so razvidni datum naročila, cena artikla in faza obdelave naročila.
 
-## VIP klub
-VIP klub je namenjen najbolj zvestim uporabnikom naše spletne trgovine. Kot delu tega izbranega kroga vam pripadajo ekskluzivne ugodnosti, s katerimi bo spletno nakupovanje še bolj priročno in praktično, ponudili pa vam bomo tudi priložnosti za še ugodnejše nakupe.
+### Podrobnosti o naročilu - sledenje pošiljke
+Znotraj vsakega naročila vidite vse podatke, ki ste jih navedli ob naročilu. Ti obsegajo naslov za pošiljanje računa, naslov za dostavo, način dostave, način plačila, identifikacijo artikla, število naročenih artiklov in ceno. Pod funkcijo »Sledenje pošiljke« pa lahko tudi preverite, kjer trenutno se nahaja vaše naročilo (priprava artiklov v skladišču, odpremo preko dostavne službe, čakanje na prevzem itd.).
 
-## Pogoji za članstvo v VIP klubu
-Članstvo v VIP klubu avtomatično pripada vsakemu članu, ki v tekočem koledarskem letu opravi:
+### Moje e-novice
+Bi radi bili obveščeni o novostih, popustih in posebnih akcijah, kot so brezplačna dostava, popusti, sezonske odprodaje, akcijski kompleti, najbolj priljubljeni artikli in podobno? Preprosto označite »Da, želim prejemati e-novice in dobivali jih boste na svoj elektronski naslov«. E-novice pošiljamo tedensko.
 
-- vsaj 10 zaključenih nakupov v minimalni vrednosti posameznega nakupa 50 € ali
-- skupno vrednost zaključenih nakupov za 800 €. ​
+### Ukinitev računa
+Če izberete možnost Ukinitev uporabniški račun, boste prejeli elektronsko sporočilo z navodili za ukinitev računa. POZOR: Ukinitev računa je nepovratna in onemogoča nadaljnji dostop do podatkov o naročilih.
