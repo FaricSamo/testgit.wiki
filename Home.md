@@ -6,10 +6,10 @@ Nakupovanje v naši spletni trgovini je varno, udobno in ugodno. Spletni trgovin
 
 Pri našem delu nas vodijo sledeče vrednote:
 
-prijaznost in pomoč pri nakupu,
-kakovost storitve,
-zanesljivost in varnost,
-hitrost storitve,
-ugodne cene,
-pozornost na malenkosti.
+- prijaznost in pomoč pri nakupu,
+- kakovost storitve,
+- zanesljivost in varnost,
+- hitrost storitve,
+- ugodne cene,
+- pozornost na malenkosti.
 Vse vrednote bomo vedno uresničevali in veseli bomo tudi vaše pomoči pri tem. V kolikor imate kakršenkoli predlog za izboljšave, pohvalo ali kritiko, nam le-to sporočite, saj nam to omogoča, da lahko naše storitve še izboljšamo za vas.
