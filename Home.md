@@ -1,4 +1,4 @@
-## # KDO SMO?
+## KDO SMO?
 Specializirana spletna računalniška trgovina, super ponudba komponent, prenosnikov, kablov, konzol, iger, monitorjev, routerjev, PCjev. Vikend akcije. Dnevne akcije. Top grafične kartice. Prostorna trgovina 600m2. Tedenske akcije. Dobra izbira prenosnikov.
 
 ## Zakaj izbrati nas?
