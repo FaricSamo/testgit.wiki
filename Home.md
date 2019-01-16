@@ -6,7 +6,7 @@ V naši spletni trgovini vam Moj račun omogoča hiter in preprost dostop do pod
 
 Na uvodni strani Moj račun boste našli praktičen pregled. Tu lahko spreminjate gesla, urejate osebne podatke in naslove dostave ter računa, se prijavite na e-novice itd.
 
-## 1. Moja naročila
+## Moja naročila
 ### Pregled naročil
 Vsa naročila so sistematično urejena po datumu. Vsako naročilo je opremljeno z lastno zaporedno številko, ki jo lahko uporabljate za lažjo komunikacijo z referenti Centra za pomoč uporabnikom in identifikacijo artikla pri osebnem prevzemu. Iz seznama so razvidni datum naročila, cena artikla in faza obdelave naročila.
 
