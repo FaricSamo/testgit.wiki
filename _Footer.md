@@ -1,1 +1,1 @@
-© 2019 Zasebnost Varnost Pomoč Kontakt
+© 2019 * Zasebnost * Varnost * Pomoč * Kontakt
