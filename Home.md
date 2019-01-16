@@ -13,3 +13,12 @@ Pri našem delu nas vodijo sledeče vrednote:
 - ugodne cene,
 - pozornost na malenkosti.
 Vse vrednote bomo vedno uresničevali in veseli bomo tudi vaše pomoči pri tem. V kolikor imate kakršenkoli predlog za izboljšave, pohvalo ali kritiko, nam le-to sporočite, saj nam to omogoča, da lahko naše storitve še izboljšamo za vas.
+
+## VIP klub
+VIP klub je namenjen najbolj zvestim uporabnikom naše spletne trgovine. Kot delu tega izbranega kroga vam pripadajo ekskluzivne ugodnosti, s katerimi bo spletno nakupovanje še bolj priročno in praktično, ponudili pa vam bomo tudi priložnosti za še ugodnejše nakupe.
+
+## Pogoji za članstvo v VIP klubu
+Članstvo v VIP klubu avtomatično pripada vsakemu članu, ki v tekočem koledarskem letu opravi:
+
+- vsaj 10 zaključenih nakupov v minimalni vrednosti posameznega nakupa 50 € ali
+- skupno vrednost zaključenih nakupov za 800 €. ​
