@@ -1,2 +1,2 @@
-KDO SMO?
+# KDO SMO?
 Specializirana spletna računalniška trgovina na več kot 600m2, Europark Maribor. Super ponudba komponent, prenosnikov, kablov, konzol, iger, monitorjev, routerjev, PCjev. Vikend akcije. Dnevne akcije. Top grafične kartice. Prostorna trgovina 600m2. Tedenske akcije. Dobra izbira prenosnikov.
